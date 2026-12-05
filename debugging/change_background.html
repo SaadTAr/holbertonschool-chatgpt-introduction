@@ -1,8 +1,24 @@
-document.getElementById("colorButton").addEventListener("click", function() {
-    changeBackgroundColor();
-});
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Background Color</title>
+</head>
+<body>
 
-function changeBackgroundColor() {
-    var randomColor = "#" + Math.floor(Math.random()*16777215).toString(16);
-    document.body.style.backgroundColor = randomColor;
-}
+<button id="colorButton">Change Background Color</button>
+
+<script>
+    document.getElementById("colorButton").addEventListener("click", function() {
+        changeBackgroundColor();
+    });
+
+    function changeBackgroundColor() {
+        var randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16).padStart(6, "0");
+        document.body.style.backgroundColor = randomColor;
+    }
+</script>
+
+</body>
+</html>
